@@ -1,16 +1,18 @@
-## Hi there 👋
+# ToolFleet — free utilities for traders & operators
 
-<!--
-**toolfleetdev/toolfleetdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Small, focused tools that reduce risk and decision fatigue.
 
-Here are some ideas to get you started:
+- **Prop‑Firm Daily Drawdown Planner** → compute safe risk/trade, max loss streak and export a PDF  
+  https://toolfleet.pages.dev/tools/prop-dd/
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Guide:** Prop‑Firm Daily Drawdown — how to set risk per trade (with calculator)  
+  https://toolfleet.pages.dev/guides/prop-drawdown/
+
+**Why it helps**
+
+- Clear stop rules before the day starts  
+- No oversizing early; size only when the day is green  
+- No averaging into losers
+
+**Contact:** toolfleet.info@gmail.com  
+*Educational only. Not financial advice.*
